@@ -91,6 +91,7 @@ Run these steps in order, from the repository root:
 
 ```bash
 # 1. prerequisites
+# Note: POX is not installed due to VM setup issues, so we use the Session 4 standalone topology (no controller required).
 sudo systemctl start openvswitch-switch
 sudo mn -c
 
