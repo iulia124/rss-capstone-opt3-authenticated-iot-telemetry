@@ -1,0 +1,7 @@
+# secrets - never commit
+keys/
+
+# build artifacts
+__pycache__/
+*.pyc
+*.zip
