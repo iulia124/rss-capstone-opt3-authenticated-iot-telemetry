@@ -24,7 +24,7 @@ Bogdan Enache's machine; see [Evidence of a run](#evidence-of-a-run)). Every val
 | End-to-end latency, median | 1.327 → 1.448 ms (+0.12 ms) | `overhead_*.jsonl` |
 | Key provisioning, 100 sensors | 0.097 s, 8 303 B gateway table | `provision_fleet100.txt` |
 
-The full report is in `report/RSS_Capstone_Opt3_Rosca_Enache_Report.html`.
+The full report is in `report/RSS_Capstone_Opt3_Rosca_Enache_Report.pdf`.
 
 ## Design
 
