@@ -1,0 +1,108 @@
+GATEWAY READY (plain) on 10.0.0.2:56830
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.758, "mode": "plain", "proc_us": 767.32, "rx_bytes": 77, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535862.248828}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 2.154, "mode": "plain", "proc_us": 545.85, "rx_bytes": 78, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535862.301}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.499, "mode": "plain", "proc_us": 109.09, "rx_bytes": 78, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535862.345358}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.431, "mode": "plain", "proc_us": 29.5, "rx_bytes": 78, "seq": 3, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535862.350652}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.237, "mode": "plain", "proc_us": 40.19, "rx_bytes": 78, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535862.3961}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.038, "mode": "plain", "proc_us": 31.12, "rx_bytes": 78, "seq": 4, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535862.401696}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.457, "mode": "plain", "proc_us": 39.69, "rx_bytes": 79, "seq": 11, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535862.757476}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.082, "mode": "plain", "proc_us": 31.15, "rx_bytes": 79, "seq": 21, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535863.263777}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.417, "mode": "plain", "proc_us": 28.43, "rx_bytes": 79, "seq": 31, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535863.76979}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.156, "mode": "plain", "proc_us": 37.55, "rx_bytes": 79, "seq": 41, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535864.275855}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.093, "mode": "plain", "proc_us": 33.28, "rx_bytes": 79, "seq": 51, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535864.80451}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.102, "mode": "plain", "proc_us": 42.18, "rx_bytes": 79, "seq": 61, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535865.309523}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.407, "mode": "plain", "proc_us": 34.72, "rx_bytes": 79, "seq": 71, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535865.817638}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.705, "mode": "plain", "proc_us": 48.55, "rx_bytes": 79, "seq": 81, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535866.325276}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 0.915, "mode": "plain", "proc_us": 45.49, "rx_bytes": 79, "seq": 91, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535866.854052}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 2.266, "mode": "plain", "proc_us": 42.87, "rx_bytes": 80, "seq": 100, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535867.362473}
+GATEWAY STOPPED
+GATEWAY READY (hmac) on 10.0.0.2:56830
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.619, "mode": "hmac", "proc_us": 133.66, "rx_bytes": 153, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535871.582871}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.359, "mode": "hmac", "proc_us": 71.42, "rx_bytes": 153, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535871.583972}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.384, "mode": "hmac", "proc_us": 170.63, "rx_bytes": 153, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535871.633902}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.17, "mode": "hmac", "proc_us": 65.53, "rx_bytes": 153, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535871.634573}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.25, "mode": "hmac", "proc_us": 93.14, "rx_bytes": 152, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535871.68447}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 0.934, "mode": "hmac", "proc_us": 51.05, "rx_bytes": 153, "seq": 3, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535871.68482}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 0.996, "mode": "hmac", "proc_us": 60.45, "rx_bytes": 154, "seq": 10, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535872.041594}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.164, "mode": "hmac", "proc_us": 65.13, "rx_bytes": 153, "seq": 20, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535872.547474}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.603, "mode": "hmac", "proc_us": 33.66, "rx_bytes": 154, "seq": 30, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535873.055478}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.519, "mode": "hmac", "proc_us": 52.5, "rx_bytes": 154, "seq": 40, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535873.562382}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.551, "mode": "hmac", "proc_us": 27.74, "rx_bytes": 154, "seq": 50, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535874.070714}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.793, "mode": "hmac", "proc_us": 149.68, "rx_bytes": 154, "seq": 60, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535874.578709}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.827, "mode": "hmac", "proc_us": 69.84, "rx_bytes": 154, "seq": 70, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535875.086636}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.251, "mode": "hmac", "proc_us": 32.59, "rx_bytes": 153, "seq": 80, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535875.593801}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.193, "mode": "hmac", "proc_us": 27.86, "rx_bytes": 154, "seq": 90, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535876.099891}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.504, "mode": "hmac", "proc_us": 29.75, "rx_bytes": 155, "seq": 100, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535876.607976}
+GATEWAY STOPPED
+GATEWAY READY (plain) on 10.0.0.2:56830
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 2.741, "mode": "plain", "proc_us": 57.51, "rx_bytes": 78, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535880.781563}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 2.557, "mode": "plain", "proc_us": 61.16, "rx_bytes": 78, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535880.832129}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.423, "mode": "plain", "proc_us": 41.62, "rx_bytes": 78, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535880.838482}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.419, "mode": "plain", "proc_us": 48.32, "rx_bytes": 78, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535880.881283}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 0.989, "mode": "plain", "proc_us": 40.23, "rx_bytes": 78, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535880.888566}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.195, "mode": "plain", "proc_us": 40.13, "rx_bytes": 78, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535880.931944}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.498, "mode": "plain", "proc_us": 49.63, "rx_bytes": 79, "seq": 11, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535881.287612}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.162, "mode": "plain", "proc_us": 46.36, "rx_bytes": 79, "seq": 21, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535881.79402}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 0.893, "mode": "plain", "proc_us": 32.18, "rx_bytes": 79, "seq": 31, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535882.299919}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.584, "mode": "plain", "proc_us": 39.55, "rx_bytes": 79, "seq": 41, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535882.805695}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.106, "mode": "plain", "proc_us": 35.76, "rx_bytes": 79, "seq": 51, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535883.310945}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.385, "mode": "plain", "proc_us": 35.04, "rx_bytes": 79, "seq": 61, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535883.817536}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.355, "mode": "plain", "proc_us": 55.92, "rx_bytes": 79, "seq": 70, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535884.337113}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.281, "mode": "plain", "proc_us": 61.72, "rx_bytes": 78, "seq": 80, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535884.843611}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.225, "mode": "plain", "proc_us": 40.12, "rx_bytes": 79, "seq": 90, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535885.350656}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.628, "mode": "plain", "proc_us": 34.4, "rx_bytes": 80, "seq": 100, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535885.860022}
+GATEWAY STOPPED
+GATEWAY READY (hmac) on 10.0.0.2:56830
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.663, "mode": "hmac", "proc_us": 138.29, "rx_bytes": 153, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535890.04882}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.316, "mode": "hmac", "proc_us": 106.15, "rx_bytes": 153, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535890.059233}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.836, "mode": "hmac", "proc_us": 117.84, "rx_bytes": 153, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535890.099667}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 2.266, "mode": "hmac", "proc_us": 132.62, "rx_bytes": 153, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535890.11065}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 2.182, "mode": "hmac", "proc_us": 263.37, "rx_bytes": 152, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535890.150872}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 2.171, "mode": "hmac", "proc_us": 129.17, "rx_bytes": 153, "seq": 3, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535890.162838}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 2.079, "mode": "hmac", "proc_us": 127.06, "rx_bytes": 154, "seq": 10, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535890.51774}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.102, "mode": "hmac", "proc_us": 69.24, "rx_bytes": 154, "seq": 20, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535891.024806}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.325, "mode": "hmac", "proc_us": 147.34, "rx_bytes": 153, "seq": 30, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535891.531875}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.432, "mode": "hmac", "proc_us": 65.54, "rx_bytes": 154, "seq": 40, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535892.041169}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.453, "mode": "hmac", "proc_us": 91.96, "rx_bytes": 153, "seq": 50, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535892.548103}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.196, "mode": "hmac", "proc_us": 92.04, "rx_bytes": 154, "seq": 60, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535893.06265}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.12, "mode": "hmac", "proc_us": 65.32, "rx_bytes": 154, "seq": 70, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535893.570595}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.512, "mode": "hmac", "proc_us": 122.98, "rx_bytes": 154, "seq": 80, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535894.079544}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.626, "mode": "hmac", "proc_us": 107.26, "rx_bytes": 154, "seq": 90, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535894.586525}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.559, "mode": "hmac", "proc_us": 80.83, "rx_bytes": 155, "seq": 100, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535895.091781}
+GATEWAY STOPPED
+GATEWAY READY (plain) on 10.0.0.2:56830
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.376, "mode": "plain", "proc_us": 42.8, "rx_bytes": 78, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535899.234911}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.096, "mode": "plain", "proc_us": 47.6, "rx_bytes": 78, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535899.28513}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.346, "mode": "plain", "proc_us": 39.48, "rx_bytes": 78, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535899.315588}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.058, "mode": "plain", "proc_us": 43.31, "rx_bytes": 78, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535899.335562}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 2.491, "mode": "plain", "proc_us": 117.49, "rx_bytes": 78, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535899.367564}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 0.997, "mode": "plain", "proc_us": 42.36, "rx_bytes": 78, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535899.386113}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.412, "mode": "plain", "proc_us": 43.43, "rx_bytes": 79, "seq": 11, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535899.741469}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.884, "mode": "plain", "proc_us": 90.68, "rx_bytes": 79, "seq": 21, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535900.25039}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.66, "mode": "plain", "proc_us": 39.77, "rx_bytes": 79, "seq": 31, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535900.757874}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.624, "mode": "plain", "proc_us": 43.37, "rx_bytes": 79, "seq": 41, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535901.267249}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.201, "mode": "plain", "proc_us": 42.27, "rx_bytes": 79, "seq": 51, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535901.774706}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.435, "mode": "plain", "proc_us": 40.82, "rx_bytes": 79, "seq": 61, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535902.282654}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.242, "mode": "plain", "proc_us": 42.7, "rx_bytes": 79, "seq": 71, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535902.790314}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.811, "mode": "plain", "proc_us": 53.27, "rx_bytes": 79, "seq": 81, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535903.308449}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.028, "mode": "plain", "proc_us": 47.5, "rx_bytes": 76, "seq": 91, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535903.816028}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.677, "mode": "plain", "proc_us": 38.63, "rx_bytes": 80, "seq": 100, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535904.343048}
+GATEWAY STOPPED
+GATEWAY READY (hmac) on 10.0.0.2:56830
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.521, "mode": "hmac", "proc_us": 460.42, "rx_bytes": 153, "seq": 1, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535908.503703}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 2.131, "mode": "hmac", "proc_us": 107.03, "rx_bytes": 153, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535908.54005}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.072, "mode": "hmac", "proc_us": 79.49, "rx_bytes": 153, "seq": 2, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535908.553724}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.227, "mode": "hmac", "proc_us": 167.89, "rx_bytes": 153, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535908.59093}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.509, "mode": "hmac", "proc_us": 68.38, "rx_bytes": 153, "seq": 3, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535908.604897}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.6, "mode": "hmac", "proc_us": 129.04, "rx_bytes": 153, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535908.643387}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 2.033, "mode": "hmac", "proc_us": 157.38, "rx_bytes": 154, "seq": 10, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535908.998446}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.053, "mode": "hmac", "proc_us": 94.68, "rx_bytes": 154, "seq": 20, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535909.505778}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.556, "mode": "hmac", "proc_us": 124.09, "rx_bytes": 154, "seq": 30, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535910.015001}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.349, "mode": "hmac", "proc_us": 106.59, "rx_bytes": 154, "seq": 40, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535910.52384}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.688, "mode": "hmac", "proc_us": 91.43, "rx_bytes": 154, "seq": 50, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535911.031896}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.565, "mode": "hmac", "proc_us": 90.97, "rx_bytes": 154, "seq": 61, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535911.544888}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.18, "mode": "hmac", "proc_us": 115.39, "rx_bytes": 154, "seq": 71, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535912.050859}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.436, "mode": "hmac", "proc_us": 98.16, "rx_bytes": 154, "seq": 81, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535912.559402}
+{"accepted": true, "application_anomaly": false, "device": "sensor-B", "latency_ms": 1.147, "mode": "hmac", "proc_us": 89.98, "rx_bytes": 154, "seq": 91, "src_ip": "10.0.0.3", "temp_c": 23.0, "ts": 1797535913.06505}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.676, "mode": "hmac", "proc_us": 92.78, "rx_bytes": 155, "seq": 100, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535913.593764}
+GATEWAY STOPPED

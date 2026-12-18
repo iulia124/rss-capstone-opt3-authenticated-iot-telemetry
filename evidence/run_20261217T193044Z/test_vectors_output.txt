@@ -1,0 +1,14 @@
+ID   EXPECTED           OBSERVED           RES   DESCRIPTION
+V01  bad_tag            bad_tag            PASS  changed reading: tag made for 23.0, temp_c changed to 85.0
+V02  bad_tag            bad_tag            PASS  wrong key: sensor-A message tagged with sensor-B key (impersonation)
+V03  missing_tag        missing_tag        PASS  missing tag (original Session 3 format)
+V04  accepted           accepted           PASS  fresh valid sensor-A message (replay source)
+V05  replay_or_old_seq  replay_or_old_seq  PASS  replay: the exact bytes of V04 sent again
+V06  replay_or_old_seq  replay_or_old_seq  PASS  old sequence number with a valid tag and fresh time (seq 2)
+V07  stale_timestamp    stale_timestamp    PASS  stale: valid tag, sent_at 60 s in the past (window 30 s)
+V08  future_timestamp   future_timestamp   PASS  future timestamp: valid tag, sent_at 60 s ahead
+V09  unknown_device     unknown_device     PASS  unknown device sensor-X with its own random key
+V10  bad_tag_format     bad_tag_format     PASS  tag truncated to 32 hex characters
+V11  accepted           accepted           PASS  valid sensor-B message after the attacks
+V12  accepted           accepted           PASS  valid sensor-A message after the attacks (counter not moved by rejects)
+TEST VECTORS: 12/12 PASS

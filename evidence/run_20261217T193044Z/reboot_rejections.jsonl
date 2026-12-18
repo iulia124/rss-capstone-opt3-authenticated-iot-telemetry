@@ -1,0 +1,8 @@
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 1, "mode": "hmac", "proc_us": 104.27, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535928.971345}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 2, "mode": "hmac", "proc_us": 209.57, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.172831}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 3, "mode": "hmac", "proc_us": 107.62, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.389753}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 4, "mode": "hmac", "proc_us": 108.5, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.591328}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 5, "mode": "hmac", "proc_us": 141.71, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.792921}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 1, "mode": "hmac", "proc_us": 1502.63, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535934.566118}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 2, "mode": "hmac", "proc_us": 113.75, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535934.765646}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 3, "mode": "hmac", "proc_us": 99.73, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535934.96635}

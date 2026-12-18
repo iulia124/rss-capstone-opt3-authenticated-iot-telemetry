@@ -1,0 +1,4 @@
+$ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/bench_verify.py -n 20000 --out /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/bench_verify.json
+plain n=20000 median=2.78 us mean=3.63 us p95=4.95 us bytes=76
+hmac  n=20000 median=10.93 us mean=18.25 us p95=30.00 us bytes=151
+

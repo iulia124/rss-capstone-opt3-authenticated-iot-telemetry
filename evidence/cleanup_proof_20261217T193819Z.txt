@@ -1,0 +1,26 @@
+=== clean-up started 2026-12-17T19:38:19Z
+no gateway process
+no sender process
+no tcpdump process
+=== sudo mn -c
+*** Shutting down stale tunnels
+pkill -9 -f Tunnel=Ethernet
+pkill -9 -f .ssh/mn
+rm -f ~/.ssh/mn/*
+*** Cleanup complete.
+=== proof (each line should show 0 or be empty)
+hostapd processes:        0
+wpa_supplicant processes: 1
+gateway/sender processes: 0
+tcpdump processes:        0
+station/AP interfaces:    0
+hwsim radios loaded:      0
+--- ovs-vsctl show
+51fada9e-6939-4de8-a4cf-cb6e5a719df4
+    ovs_version: "3.3.9"
+--- network namespaces
+=== clean-up finished 2026-12-17T19:38:21Z
+=== note added 2026-12-17T19:47:46Z: the remaining wpa_supplicant is the Ubuntu system service, started at boot before the lab run
+    PID USER                      STARTED COMMAND
+   1272 root     Thu Dec 17 20:54:41 2026 /usr/sbin/wpa_supplicant -u -s -O DIR=/run/wpa_supplicant GROUP=netdev
+systemctl is-active wpa_supplicant: active

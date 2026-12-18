@@ -1,0 +1,12 @@
+SENT 100 UDP telemetry packets (plain) from sensor-B seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (plain) from sensor-A seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (hmac) from sensor-A seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (hmac) from sensor-B seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (plain) from sensor-A seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (plain) from sensor-B seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (hmac) from sensor-A seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (hmac) from sensor-B seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (plain) from sensor-A seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (plain) from sensor-B seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (hmac) from sensor-B seq 1..100 to 10.0.0.2:56830
+SENT 100 UDP telemetry packets (hmac) from sensor-A seq 1..100 to 10.0.0.2:56830

@@ -1,0 +1,66 @@
+2026-12-17T19:30:44.429986Z RUN DIR /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z
+2026-12-17T19:30:44.431148Z HOST $ ls -l /home/iulia/RSS/Capstone_Opt3/keys/lab
+2026-12-17T19:30:44.457949Z HOST $ lsb_release -d
+2026-12-17T19:30:44.503671Z HOST $ uname -r
+2026-12-17T19:30:44.507970Z HOST $ /usr/bin/python3 -V
+2026-12-17T19:30:44.517248Z HOST $ hostapd -v
+2026-12-17T19:30:44.531822Z HOST $ ovs-vsctl --version
+2026-12-17T19:30:44.539351Z HOST $ iw --version
+2026-12-17T19:30:44.548218Z HOST $ tcpdump --version
+2026-12-17T19:30:44.575848Z HOST $ git -C /opt/mininet-wifi log -1 --format=mininet-wifi commit %h %cd
+2026-12-17T19:30:44.620177Z HOST $ /home/iulia/mininet-wifi-venv/bin/python -c import mininet,mn_wifi; print('mininet', mininet.__version__ if hasattr(mininet,'__version__') else '?')
+2026-12-17T19:30:44.653412Z HOST $ sh -c command -v suricata && suricata -V || echo 'suricata: not installed (not needed for Option 3 core tasks)'
+2026-12-17T19:30:44.657941Z HOST $ sh -c ls /var/ossec/bin/wazuh-control 2>/dev/null || echo 'wazuh: not installed on this VM'
+2026-12-17T19:30:46.194464Z HOST $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/provision_keys.py --out /home/iulia/RSS/Capstone_Opt3/keys/fleet100 --fleet 100
+2026-12-17T19:30:46.291391Z HOST $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/bench_verify.py -n 20000 --out /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/bench_verify.json
+2026-12-17T19:30:56.522924Z sta1 $ ping -c 3 10.0.0.2
+2026-12-17T19:30:58.538326Z sta3 $ ping -c 3 10.0.0.2
+2026-12-17T19:31:00.560182Z sta2 $ iw dev sta2-wlan0 link
+2026-12-17T19:31:00.568931Z sta1 $ iw dev sta1-wlan0 link
+2026-12-17T19:31:00.578537Z sta3 $ iw dev sta3-wlan0 link
+2026-12-17T19:31:00.594693Z PHASE 1 overhead: 3 reps x {plain,hmac} x 2 sensors x 100 msgs @ 0.05s
+2026-12-17T19:31:00.595052Z sta2 $ tcpdump -i sta2-wlan0 -n -Z root -w /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_plain_rep1.pcap udp port 56830 &
+2026-12-17T19:31:00.596584Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode plain --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_plain.jsonl &
+2026-12-17T19:31:02.099870Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode plain --temp 23.0 &
+2026-12-17T19:31:02.101606Z sta3 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-B --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode plain --temp 23.0 &
+2026-12-17T19:31:09.947919Z sta2 $ tcpdump -i sta2-wlan0 -n -Z root -w /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_hmac_rep1.pcap udp port 56830 &
+2026-12-17T19:31:09.949821Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode hmac --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_hmac.jsonl --keys /home/iulia/RSS/Capstone_Opt3/keys/lab/gateway_keys.json &
+2026-12-17T19:31:11.452196Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key &
+2026-12-17T19:31:11.454506Z sta3 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-B --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-B.key &
+2026-12-17T19:31:19.167836Z sta2 $ tcpdump -i sta2-wlan0 -n -Z root -w /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_plain_rep2.pcap udp port 56830 &
+2026-12-17T19:31:19.170475Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode plain --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_plain.jsonl &
+2026-12-17T19:31:20.674097Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode plain --temp 23.0 &
+2026-12-17T19:31:20.676697Z sta3 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-B --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode plain --temp 23.0 &
+2026-12-17T19:31:28.440240Z sta2 $ tcpdump -i sta2-wlan0 -n -Z root -w /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_hmac_rep2.pcap udp port 56830 &
+2026-12-17T19:31:28.448062Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode hmac --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_hmac.jsonl --keys /home/iulia/RSS/Capstone_Opt3/keys/lab/gateway_keys.json &
+2026-12-17T19:31:29.963329Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key &
+2026-12-17T19:31:29.964951Z sta3 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-B --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-B.key &
+2026-12-17T19:31:37.644217Z sta2 $ tcpdump -i sta2-wlan0 -n -Z root -w /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_plain_rep3.pcap udp port 56830 &
+2026-12-17T19:31:37.646328Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode plain --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_plain.jsonl &
+2026-12-17T19:31:39.151680Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode plain --temp 23.0 &
+2026-12-17T19:31:39.155046Z sta3 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-B --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode plain --temp 23.0 &
+2026-12-17T19:31:46.895443Z sta2 $ tcpdump -i sta2-wlan0 -n -Z root -w /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_hmac_rep3.pcap udp port 56830 &
+2026-12-17T19:31:46.898251Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode hmac --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/overhead_hmac.jsonl --keys /home/iulia/RSS/Capstone_Opt3/keys/lab/gateway_keys.json &
+2026-12-17T19:31:48.399605Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key &
+2026-12-17T19:31:48.401904Z sta3 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-B --target 10.0.0.2 --port 56830 --count 100 --interval 0.05 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-B.key &
+2026-12-17T19:31:56.164980Z PHASE 2 test vectors (valid traffic from two sensors + attacks from sta3)
+2026-12-17T19:31:56.168745Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode hmac --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/vectors_gateway.jsonl --keys /home/iulia/RSS/Capstone_Opt3/keys/lab/gateway_keys.json --state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/vectors_state.json --reject-log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/rejections.jsonl &
+2026-12-17T19:31:57.670737Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 10 --interval 0.2 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key --seq-state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/vectors_A.seq &
+2026-12-17T19:31:57.672349Z sta3 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-B --target 10.0.0.2 --port 56830 --count 10 --interval 0.2 --mode hmac --temp 22.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-B.key --seq-state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/vectors_B.seq &
+2026-12-17T19:32:00.795473Z sta3 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/test_vectors.py --target 10.0.0.2 --port 56830 --keys /home/iulia/RSS/Capstone_Opt3/keys/lab --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/vectors_gateway.jsonl --next-a 11 --next-b 11 --out /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/test_vectors.json
+2026-12-17T19:32:06.018157Z test_vectors.py exit code 0
+2026-12-17T19:32:06.235634Z PHASE 3 sensor reboot (counter restart) and gateway restart
+2026-12-17T19:32:06.236560Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode hmac --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_gateway.jsonl --keys /home/iulia/RSS/Capstone_Opt3/keys/lab/gateway_keys.json --state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_state.json --reject-log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_rejections.jsonl &
+2026-12-17T19:32:07.740982Z R1 boot 1: sensor-A with persistent counter, 5 msgs (expect seq 1..5 accepted)
+2026-12-17T19:32:07.742191Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 5 --interval 0.2 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key --seq-state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_A.seq
+2026-12-17T19:32:08.893161Z R2 reboot WITHOUT persistent counter: seq restarts at 1 (expect 5 rejected)
+2026-12-17T19:32:08.893442Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 5 --interval 0.2 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key
+2026-12-17T19:32:10.003105Z R3 reboot WITH persistent counter (expect seq 6..10 accepted)
+2026-12-17T19:32:10.003379Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 5 --interval 0.2 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key --seq-state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_A.seq
+2026-12-17T19:32:12.103655Z R4 gateway restart, state reloaded from reboot_state.json
+2026-12-17T19:32:12.935313Z sta2 $ /usr/bin/python3 -u /home/iulia/RSS/Capstone_Opt3/scripts/iot_gateway_hmac.py --bind 10.0.0.2 --port 56830 --mode hmac --log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_gateway.jsonl --keys /home/iulia/RSS/Capstone_Opt3/keys/lab/gateway_keys.json --state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_state.json --reject-log /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_rejections.jsonl &
+2026-12-17T19:32:14.437896Z R5 after gateway restart, sensor without counter again (expect 3 rejected)
+2026-12-17T19:32:14.438610Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 3 --interval 0.2 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key
+2026-12-17T19:32:15.174194Z R6 after gateway restart, persistent counter (expect seq 11..13 accepted)
+2026-12-17T19:32:15.174870Z sta1 $ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/iot_sender_hmac.py --device sensor-A --target 10.0.0.2 --port 56830 --count 3 --interval 0.2 --mode hmac --temp 23.0 --key-file /home/iulia/RSS/Capstone_Opt3/keys/lab/sensor-A.key --seq-state /home/iulia/RSS/Capstone_Opt3/evidence/run_20261217T193044Z/reboot_A.seq
+2026-12-17T19:32:20.748828Z FINISHED rc=0

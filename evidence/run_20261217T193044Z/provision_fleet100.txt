@@ -1,0 +1,5 @@
+$ /usr/bin/python3 /home/iulia/RSS/Capstone_Opt3/scripts/provision_keys.py --out /home/iulia/RSS/Capstone_Opt3/keys/fleet100 --fleet 100
+PROVISIONED 100 device keys in /home/iulia/RSS/Capstone_Opt3/keys/fleet100 (files mode 600)
+
+elapsed_s 0.097
+gateway_table_bytes 8303

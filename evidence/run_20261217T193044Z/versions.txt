@@ -1,0 +1,51 @@
+$ lsb_release -d
+Description:	Ubuntu 24.04.5 LTS
+
+$ uname -r
+7.0.0-44-generic
+
+$ /usr/bin/python3 -V
+Python 3.12.3
+
+$ hostapd -v
+hostapd v2.10
+User space daemon for IEEE 802.11 AP management,
+IEEE 802.1X/WPA/WPA2/EAP/RADIUS Authenticator
+Copyright (c) 2002-2022, Jouni Malinen <j@w1.fi> and contributors
+
+$ ovs-vsctl --version
+ovs-vsctl (Open vSwitch) 3.3.9
+DB Schema 8.5.1
+
+$ iw --version
+iw version 6.7
+
+$ tcpdump --version
+tcpdump version 4.99.4
+libpcap version 1.10.4 (with TPACKET_V3)
+OpenSSL 3.0.13 30 Jan 2024
+
+$ git -C /opt/mininet-wifi log -1 --format=mininet-wifi commit %h %cd
+mininet-wifi commit 90c2d1df Wed Oct 21 20:21:23 2026 -0300
+
+$ /home/iulia/mininet-wifi-venv/bin/python -c import mininet,mn_wifi; print('mininet', mininet.__version__ if hasattr(mininet,'__version__') else '?')
+mininet ?
+
+$ sh -c command -v suricata && suricata -V || echo 'suricata: not installed (not needed for Option 3 core tasks)'
+suricata: not installed (not needed for Option 3 core tasks)
+
+$ sh -c ls /var/ossec/bin/wazuh-control 2>/dev/null || echo 'wazuh: not installed on this VM'
+wazuh: not installed on this VM
+
+$ pip show mininet (venv)
+Name: mininet
+Version: 2.3.1b4
+Summary: Process-based OpenFlow emulator
+Home-page: 
+Author: Bob Lantz
+Author-email: rlantz@cs.stanford.edu
+License: BSD
+Location: /home/iulia/mininet-wifi-venv/lib/python3.12/site-packages
+Requires: setuptools
+Required-by: 
+

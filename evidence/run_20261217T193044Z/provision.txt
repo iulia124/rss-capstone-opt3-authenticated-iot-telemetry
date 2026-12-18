@@ -1,0 +1,7 @@
+$ ls -l /home/iulia/RSS/Capstone_Opt3/keys/lab
+total 16
+-rw------- 1 iulia iulia 165 Dec 17 21:22 gateway_keys.json
+-rw------- 1 iulia iulia  65 Dec 17 21:22 master.secret
+-rw------- 1 iulia iulia  65 Dec 17 21:22 sensor-A.key
+-rw------- 1 iulia iulia  65 Dec 17 21:22 sensor-B.key
+

@@ -1,0 +1,236 @@
+[
+ {
+  "id": "V01",
+  "description": "changed reading: tag made for 23.0, temp_c changed to 85.0",
+  "expected": "bad_tag",
+  "observed": "bad_tag",
+  "result": "PASS",
+  "bytes": 154,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 11,
+   "mode": "hmac",
+   "proc_us": 116.15,
+   "reason": "bad_tag",
+   "rx_bytes": 154,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535920.877641
+  }
+ },
+ {
+  "id": "V02",
+  "description": "wrong key: sensor-A message tagged with sensor-B key (impersonation)",
+  "expected": "bad_tag",
+  "observed": "bad_tag",
+  "result": "PASS",
+  "bytes": 154,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 12,
+   "mode": "hmac",
+   "proc_us": 737.89,
+   "reason": "bad_tag",
+   "rx_bytes": 154,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535921.178171
+  }
+ },
+ {
+  "id": "V03",
+  "description": "missing tag (original Session 3 format)",
+  "expected": "missing_tag",
+  "observed": "missing_tag",
+  "result": "PASS",
+  "bytes": 79,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 13,
+   "mode": "hmac",
+   "proc_us": 61.02,
+   "reason": "missing_tag",
+   "rx_bytes": 79,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535921.479144
+  }
+ },
+ {
+  "id": "V04",
+  "description": "fresh valid sensor-A message (replay source)",
+  "expected": "accepted",
+  "observed": "accepted",
+  "result": "PASS",
+  "bytes": 154,
+  "gateway_record": {
+   "accepted": true,
+   "application_anomaly": false,
+   "device": "sensor-A",
+   "latency_ms": 903.663,
+   "mode": "hmac",
+   "proc_us": 114.88,
+   "rx_bytes": 154,
+   "seq": 14,
+   "src_ip": "10.0.0.3",
+   "temp_c": 23.0,
+   "ts": 1797535921.779788
+  }
+ },
+ {
+  "id": "V05",
+  "description": "replay: the exact bytes of V04 sent again",
+  "expected": "replay_or_old_seq",
+  "observed": "replay_or_old_seq",
+  "result": "PASS",
+  "bytes": 154,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 14,
+   "mode": "hmac",
+   "proc_us": 140.23,
+   "reason": "replay_or_old_seq",
+   "rx_bytes": 154,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535922.080866
+  }
+ },
+ {
+  "id": "V06",
+  "description": "old sequence number with a valid tag and fresh time (seq 2)",
+  "expected": "replay_or_old_seq",
+  "observed": "replay_or_old_seq",
+  "result": "PASS",
+  "bytes": 153,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 2,
+   "mode": "hmac",
+   "proc_us": 124.7,
+   "reason": "replay_or_old_seq",
+   "rx_bytes": 153,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535922.38081
+  }
+ },
+ {
+  "id": "V07",
+  "description": "stale: valid tag, sent_at 60 s in the past (window 30 s)",
+  "expected": "stale_timestamp",
+  "observed": "stale_timestamp",
+  "result": "PASS",
+  "bytes": 154,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 15,
+   "mode": "hmac",
+   "proc_us": 120.66,
+   "reason": "stale_timestamp",
+   "rx_bytes": 154,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535922.681547
+  }
+ },
+ {
+  "id": "V08",
+  "description": "future timestamp: valid tag, sent_at 60 s ahead",
+  "expected": "future_timestamp",
+  "observed": "future_timestamp",
+  "result": "PASS",
+  "bytes": 154,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 16,
+   "mode": "hmac",
+   "proc_us": 169.66,
+   "reason": "future_timestamp",
+   "rx_bytes": 154,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535922.983369
+  }
+ },
+ {
+  "id": "V09",
+  "description": "unknown device sensor-X with its own random key",
+  "expected": "unknown_device",
+  "observed": "unknown_device",
+  "result": "PASS",
+  "bytes": 153,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-X",
+   "claimed_seq": 1,
+   "mode": "hmac",
+   "proc_us": 52.17,
+   "reason": "unknown_device",
+   "rx_bytes": 153,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535923.28224
+  }
+ },
+ {
+  "id": "V10",
+  "description": "tag truncated to 32 hex characters",
+  "expected": "bad_tag_format",
+  "observed": "bad_tag_format",
+  "result": "PASS",
+  "bytes": 122,
+  "gateway_record": {
+   "accepted": false,
+   "claimed_device": "sensor-A",
+   "claimed_seq": 17,
+   "mode": "hmac",
+   "proc_us": 71.91,
+   "reason": "bad_tag_format",
+   "rx_bytes": 122,
+   "src_ip": "10.0.0.3",
+   "ts": 1797535923.582874
+  }
+ },
+ {
+  "id": "V11",
+  "description": "valid sensor-B message after the attacks",
+  "expected": "accepted",
+  "observed": "accepted",
+  "result": "PASS",
+  "bytes": 154,
+  "gateway_record": {
+   "accepted": true,
+   "application_anomaly": false,
+   "device": "sensor-B",
+   "latency_ms": 3006.962,
+   "mode": "hmac",
+   "proc_us": 139.23,
+   "rx_bytes": 154,
+   "seq": 11,
+   "src_ip": "10.0.0.3",
+   "temp_c": 22.5,
+   "ts": 1797535923.883195
+  }
+ },
+ {
+  "id": "V12",
+  "description": "valid sensor-A message after the attacks (counter not moved by rejects)",
+  "expected": "accepted",
+  "observed": "accepted",
+  "result": "PASS",
+  "bytes": 153,
+  "gateway_record": {
+   "accepted": true,
+   "application_anomaly": false,
+   "device": "sensor-A",
+   "latency_ms": 3308.034,
+   "mode": "hmac",
+   "proc_us": 138.09,
+   "rx_bytes": 153,
+   "seq": 18,
+   "src_ip": "10.0.0.3",
+   "temp_c": 23.1,
+   "ts": 1797535924.184284
+  }
+ }
+]

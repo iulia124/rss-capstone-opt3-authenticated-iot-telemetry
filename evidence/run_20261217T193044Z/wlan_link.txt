@@ -1,0 +1,33 @@
+Connected to 02:00:00:00:03:00 (on sta2-wlan0)
+	SSID: RSS-CAP-IOT
+	freq: 2412.0
+	RX: 7699 bytes (131 packets)
+	TX: 1989 bytes (20 packets)
+	signal: -36 dBm
+	rx bitrate: 48.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+Connected to 02:00:00:00:03:00 (on sta1-wlan0)
+	SSID: RSS-CAP-IOT
+	freq: 2412.0
+	RX: 7519 bytes (130 packets)
+	TX: 1581 bytes (16 packets)
+	signal: -36 dBm
+	rx bitrate: 36.0 MBit/s
+	tx bitrate: 54.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100
+Connected to 02:00:00:00:03:00 (on sta3-wlan0)
+	SSID: RSS-CAP-IOT
+	freq: 2412.0
+	RX: 7063 bytes (126 packets)
+	TX: 1233 bytes (13 packets)
+	signal: -36 dBm
+	rx bitrate: 18.0 MBit/s
+	tx bitrate: 48.0 MBit/s
+	bss flags: short-slot-time
+	dtim period: 2
+	beacon int: 100

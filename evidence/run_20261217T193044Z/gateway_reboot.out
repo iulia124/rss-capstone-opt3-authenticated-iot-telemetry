@@ -1,0 +1,20 @@
+GATEWAY READY (hmac) on 10.0.0.2:56830
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.603, "mode": "hmac", "proc_us": 316.14, "rx_bytes": 153, "seq": 1, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535927.871811}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.641, "mode": "hmac", "proc_us": 107.43, "rx_bytes": 153, "seq": 2, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535928.076385}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.261, "mode": "hmac", "proc_us": 91.96, "rx_bytes": 153, "seq": 3, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535928.279075}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.277, "mode": "hmac", "proc_us": 95.14, "rx_bytes": 153, "seq": 4, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535928.481647}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.594, "mode": "hmac", "proc_us": 97.11, "rx_bytes": 153, "seq": 5, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535928.684549}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 1, "mode": "hmac", "proc_us": 104.27, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535928.971345}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 2, "mode": "hmac", "proc_us": 209.57, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.172831}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 3, "mode": "hmac", "proc_us": 107.62, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.389753}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 4, "mode": "hmac", "proc_us": 108.5, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.591328}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 5, "mode": "hmac", "proc_us": 141.71, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535929.792921}
+GATEWAY STOPPED
+GATEWAY READY (hmac) on 10.0.0.2:56830
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 1, "mode": "hmac", "proc_us": 1502.63, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535934.566118}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 2, "mode": "hmac", "proc_us": 113.75, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535934.765646}
+{"accepted": false, "claimed_device": "sensor-A", "claimed_seq": 3, "mode": "hmac", "proc_us": 99.73, "reason": "replay_or_old_seq", "rx_bytes": 153, "src_ip": "10.0.0.1", "ts": 1797535934.96635}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.935, "mode": "hmac", "proc_us": 94.68, "rx_bytes": 154, "seq": 11, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535935.316879}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 1.412, "mode": "hmac", "proc_us": 97.03, "rx_bytes": 154, "seq": 12, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535935.52192}
+{"accepted": true, "application_anomaly": false, "device": "sensor-A", "latency_ms": 10.766, "mode": "hmac", "proc_us": 343.43, "rx_bytes": 154, "seq": 13, "src_ip": "10.0.0.1", "temp_c": 23.0, "ts": 1797535935.745486}
+GATEWAY STOPPED

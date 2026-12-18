@@ -1,0 +1,258 @@
+{
+ "run_dir": "evidence/run_20261217T193044Z",
+ "overhead": {
+  "plain": {
+   "file": "overhead_plain.jsonl",
+   "received": 600,
+   "accepted": 600,
+   "rejected": 0,
+   "udp_payload_bytes": {
+    "n": 600,
+    "median": 79.0,
+    "mean": 78.813,
+    "p95": 79,
+    "max": 80
+   },
+   "frame_bytes": {
+    "n": 600,
+    "median": 121.0,
+    "mean": 120.813,
+    "p95": 121,
+    "max": 122
+   },
+   "frames_captured": 600,
+   "proc_us": {
+    "n": 600,
+    "median": 40.865,
+    "mean": 50.419,
+    "p95": 79.21,
+    "max": 767.32
+   },
+   "latency_ms": {
+    "n": 600,
+    "median": 1.327,
+    "mean": 1.493,
+    "p95": 2.32,
+    "max": 21.588
+   }
+  },
+  "hmac": {
+   "file": "overhead_hmac.jsonl",
+   "received": 600,
+   "accepted": 600,
+   "rejected": 0,
+   "udp_payload_bytes": {
+    "n": 600,
+    "median": 154.0,
+    "mean": 153.803,
+    "p95": 154,
+    "max": 155
+   },
+   "frame_bytes": {
+    "n": 600,
+    "median": 196.0,
+    "mean": 195.803,
+    "p95": 196,
+    "max": 197
+   },
+   "frames_captured": 600,
+   "proc_us": {
+    "n": 600,
+    "median": 93.78,
+    "mean": 109.838,
+    "p95": 226.79,
+    "max": 814.94
+   },
+   "latency_ms": {
+    "n": 600,
+    "median": 1.448,
+    "mean": 1.558,
+    "p95": 2.282,
+    "max": 13.704
+   }
+  }
+ },
+ "overhead_sent": {
+  "plain": 600,
+  "hmac": 600
+ },
+ "bench": {
+  "plain": {
+   "n": 20000,
+   "median_us": 2.78,
+   "mean_us": 3.63,
+   "p95_us": 4.95,
+   "bytes": 76
+  },
+  "hmac": {
+   "n": 20000,
+   "median_us": 10.93,
+   "mean_us": 18.25,
+   "p95_us": 30.0,
+   "bytes": 151
+  }
+ },
+ "test_vectors": [
+  {
+   "id": "V01",
+   "description": "changed reading: tag made for 23.0, temp_c changed to 85.0",
+   "expected": "bad_tag",
+   "observed": "bad_tag",
+   "result": "PASS",
+   "bytes": 154
+  },
+  {
+   "id": "V02",
+   "description": "wrong key: sensor-A message tagged with sensor-B key (impersonation)",
+   "expected": "bad_tag",
+   "observed": "bad_tag",
+   "result": "PASS",
+   "bytes": 154
+  },
+  {
+   "id": "V03",
+   "description": "missing tag (original Session 3 format)",
+   "expected": "missing_tag",
+   "observed": "missing_tag",
+   "result": "PASS",
+   "bytes": 79
+  },
+  {
+   "id": "V04",
+   "description": "fresh valid sensor-A message (replay source)",
+   "expected": "accepted",
+   "observed": "accepted",
+   "result": "PASS",
+   "bytes": 154
+  },
+  {
+   "id": "V05",
+   "description": "replay: the exact bytes of V04 sent again",
+   "expected": "replay_or_old_seq",
+   "observed": "replay_or_old_seq",
+   "result": "PASS",
+   "bytes": 154
+  },
+  {
+   "id": "V06",
+   "description": "old sequence number with a valid tag and fresh time (seq 2)",
+   "expected": "replay_or_old_seq",
+   "observed": "replay_or_old_seq",
+   "result": "PASS",
+   "bytes": 153
+  },
+  {
+   "id": "V07",
+   "description": "stale: valid tag, sent_at 60 s in the past (window 30 s)",
+   "expected": "stale_timestamp",
+   "observed": "stale_timestamp",
+   "result": "PASS",
+   "bytes": 154
+  },
+  {
+   "id": "V08",
+   "description": "future timestamp: valid tag, sent_at 60 s ahead",
+   "expected": "future_timestamp",
+   "observed": "future_timestamp",
+   "result": "PASS",
+   "bytes": 154
+  },
+  {
+   "id": "V09",
+   "description": "unknown device sensor-X with its own random key",
+   "expected": "unknown_device",
+   "observed": "unknown_device",
+   "result": "PASS",
+   "bytes": 153
+  },
+  {
+   "id": "V10",
+   "description": "tag truncated to 32 hex characters",
+   "expected": "bad_tag_format",
+   "observed": "bad_tag_format",
+   "result": "PASS",
+   "bytes": 122
+  },
+  {
+   "id": "V11",
+   "description": "valid sensor-B message after the attacks",
+   "expected": "accepted",
+   "observed": "accepted",
+   "result": "PASS",
+   "bytes": 154
+  },
+  {
+   "id": "V12",
+   "description": "valid sensor-A message after the attacks (counter not moved by rejects)",
+   "expected": "accepted",
+   "observed": "accepted",
+   "result": "PASS",
+   "bytes": 153
+  }
+ ],
+ "vectors_valid_accepted": {
+  "sensor-B": 11,
+  "sensor-A": 12
+ },
+ "rejection_reasons": {
+  "bad_tag": 2,
+  "missing_tag": 1,
+  "replay_or_old_seq": 2,
+  "stale_timestamp": 1,
+  "future_timestamp": 1,
+  "unknown_device": 1,
+  "bad_tag_format": 1
+ },
+ "reboot": [
+  {
+   "first": 1,
+   "last": 5,
+   "n": 5,
+   "result": "accepted"
+  },
+  {
+   "first": 1,
+   "last": 5,
+   "n": 5,
+   "result": "replay_or_old_seq"
+  },
+  {
+   "first": 6,
+   "last": 10,
+   "n": 5,
+   "result": "accepted"
+  },
+  {
+   "first": 1,
+   "last": 3,
+   "n": 3,
+   "result": "replay_or_old_seq"
+  },
+  {
+   "first": 11,
+   "last": 13,
+   "n": 3,
+   "result": "accepted"
+  }
+ ],
+ "fleet100": {
+  "elapsed_s": 0.097,
+  "gateway_table_bytes": 8303
+ },
+ "tls_s4": {
+  "hw-size-short.txt": {
+   "36006": {
+    "packets": 17,
+    "payload_bytes": 2632,
+    "data_packets": 8
+   }
+  },
+  "hw-size-long.txt": {
+   "56878": {
+    "packets": 17,
+    "payload_bytes": 2652,
+    "data_packets": 8
+   }
+  }
+ }
+}
